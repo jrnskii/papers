@@ -1,3 +1,5 @@
+# LICENSE NOTICE
+
     THE CURSE OF KNOWLEDGE LICENSE
     Version 1.0, April 2025
 
